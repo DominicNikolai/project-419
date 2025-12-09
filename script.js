@@ -131,7 +131,6 @@ const resizeObserver = new ResizeObserver(() => {
 });
 
 resizeObserver.observe(document.body);
-
 setTimeout(() => {
   activate(nav.querySelector('li'));
 }, 200);
