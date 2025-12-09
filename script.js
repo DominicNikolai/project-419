@@ -86,7 +86,6 @@ function updateEffectPosition(element) {
     width: `${pos.width}px`,
     height: `${pos.height}px`
   };
-
   Object.assign(effectEl.style, styles);
   Object.assign(textEl.style, styles);
   textEl.classList.remove('hidden');
