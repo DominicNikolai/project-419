@@ -103,7 +103,6 @@ const activate = $el => {
     });
     $el.classList.add('active');
     textEl.classList.remove('active');
-
     setTimeout(() => {
       textEl.classList.add('active');
     }, 100);
