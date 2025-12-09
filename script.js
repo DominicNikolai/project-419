@@ -94,7 +94,6 @@ function updateEffectPosition(element) {
 
 const activate = $el => {
   updateEffectPosition($el);
-
   if (!$el.classList.contains('active')) {
     nav.querySelectorAll('li').forEach($el => {
       $el.classList.remove('active');
