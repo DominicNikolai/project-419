@@ -106,7 +106,6 @@ const activate = $el => {
     setTimeout(() => {
       textEl.classList.add('active');
     }, 100);
-
     makeParticles(effectEl);
   }
 };
