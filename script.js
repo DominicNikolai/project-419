@@ -123,7 +123,6 @@ nav.querySelectorAll('li').forEach($el => {
   });
 });
 
-// Resize Observer
 const resizeObserver = new ResizeObserver(() => {
   const activeEl = nav.querySelector('li.active');
   if (activeEl) {
